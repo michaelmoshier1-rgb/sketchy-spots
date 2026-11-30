@@ -144,11 +144,11 @@
 "close_price": -113.0,
 "clv": -1.0,
 "closed_at": "2026-11-29T16:47:28.430794-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "W",
+"pl": 0.9615,
+"home_score": 17.0,
+"away_score": 27.0,
+"graded_at": "2026-11-29T20:45:52.386093-05:00"
 },
 "401873086|spread": {
 "id": "401873086|spread",
@@ -170,10 +170,10 @@
 "units": 1.0,
 "locked_at": "2026-11-25T21:12:10.254353-05:00",
 "lock_key": "first-run 2026-11-25T21:12:10.254353-05:00",
-"close_line": null,
-"close_price": null,
-"clv": null,
-"closed_at": null,
+"close_line": -6.5,
+"close_price": -106.0,
+"clv": 2.0,
+"closed_at": "2026-11-29T20:45:52.386093-05:00",
 "result": null,
 "pl": null,
 "home_score": null,
@@ -2634,11 +2634,11 @@
 "close_price": -106.0,
 "clv": 1.0,
 "closed_at": "2026-11-29T18:19:42.140562-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "W",
+"pl": 0.9091,
+"home_score": 101.0,
+"away_score": 108.0,
+"graded_at": "2026-11-29T20:45:52.386093-05:00"
 },
 "401910057|spread": {
 "id": "401910057|spread",
@@ -2664,11 +2664,11 @@
 "close_price": -108.0,
 "clv": -1.0,
 "closed_at": "2026-11-29T18:19:42.140562-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 118.0,
+"away_score": 105.0,
+"graded_at": "2026-11-29T20:45:52.386093-05:00"
 },
 "401910059|spread": {
 "id": "401910059|spread",
@@ -2690,10 +2690,10 @@
 "units": 1.0,
 "locked_at": "2026-11-29T08:59:45.697312-05:00",
 "lock_key": "2026-11-29T08:00:00-05:00",
-"close_line": null,
-"close_price": null,
-"clv": null,
-"closed_at": null,
+"close_line": 3.5,
+"close_price": -120.0,
+"clv": -1.0,
+"closed_at": "2026-11-29T20:45:52.386093-05:00",
 "result": null,
 "pl": null,
 "home_score": null,
@@ -3170,10 +3170,10 @@
 "units": 1.0,
 "locked_at": "2026-11-29T08:59:45.697312-05:00",
 "lock_key": "2026-11-29T08:00:00-05:00",
-"close_line": null,
-"close_price": null,
-"clv": null,
-"closed_at": null,
+"close_line": -21.5,
+"close_price": -108.0,
+"clv": -2.0,
+"closed_at": "2026-11-29T20:45:52.386093-05:00",
 "result": null,
 "pl": null,
 "home_score": null,
@@ -3204,11 +3204,11 @@
 "close_price": 240.0,
 "clv": -0.0411,
 "closed_at": "2026-11-29T17:30:41.852591-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 4.0,
+"away_score": 3.0,
+"graded_at": "2026-11-29T20:45:52.386093-05:00"
 },
 "401869542|spread": {
 "id": "401869542|spread",
@@ -6222,7 +6222,7 @@
 }
 },
 "401869542|spread": {
-"t": "2026-11-29T19:17:32.551644-05:00",
+"t": "2026-11-29T20:45:52.386093-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -6249,7 +6249,7 @@
 }
 },
 "401858318|spread": {
-"t": "2026-11-29T19:17:32.551644-05:00",
+"t": "2026-11-29T20:45:52.386093-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -6276,7 +6276,7 @@
 }
 },
 "401869532|spread": {
-"t": "2026-11-29T19:17:32.551644-05:00",
+"t": "2026-11-29T20:45:52.386093-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -6303,7 +6303,7 @@
 }
 },
 "401869534|spread": {
-"t": "2026-11-29T19:17:32.551644-05:00",
+"t": "2026-11-29T20:45:52.386093-05:00",
 "odds": {
 "spread": {
 "open": [
