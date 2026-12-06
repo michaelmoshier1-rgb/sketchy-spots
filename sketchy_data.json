@@ -3294,11 +3294,11 @@
 "close_price": -105.0,
 "clv": -3.5,
 "closed_at": "2026-12-05T20:48:36.417065-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 39.0,
+"away_score": 38.0,
+"graded_at": "2026-12-06T00:41:47.846235-05:00"
 },
 "401869534|spread": {
 "id": "401869534|spread",
