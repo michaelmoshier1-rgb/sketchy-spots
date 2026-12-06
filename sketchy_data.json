@@ -3324,11 +3324,11 @@
 "close_price": -110.0,
 "clv": -27.5,
 "closed_at": "2026-12-05T20:48:36.417065-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 31.0,
+"away_score": 21.0,
+"graded_at": "2026-12-05T23:46:36.828406-05:00"
 },
 "401910064|spread": {
 "id": "401910064|spread",
@@ -6204,11 +6204,11 @@
 "close_price": -114.0,
 "clv": 0.0,
 "closed_at": "2026-12-05T20:48:36.417065-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 99.0,
+"away_score": 85.0,
+"graded_at": "2026-12-05T23:46:36.828406-05:00"
 },
 "401892861|ml": {
 "id": "401892861|ml",
