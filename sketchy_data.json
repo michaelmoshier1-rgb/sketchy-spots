@@ -7529,6 +7529,126 @@
 "home_score": null,
 "away_score": null,
 "graded_at": null
+},
+"401873117|spread": {
+"id": "401873117|spread",
+"sport": "nfl",
+"mkt": "spread",
+"event_id": "401873117",
+"commence": "2026-12-13T13:00:00-05:00",
+"game": "Titans @ Lions",
+"home": "Lions",
+"away": "Titans",
+"side": "away",
+"team": "Titans",
+"line": 8.5,
+"price": -111.0,
+"dec": 1.9009,
+"ours": 12.5,
+"gap": 4.04,
+"mkt_p": null,
+"units": 1.0,
+"locked_at": "2026-12-08T09:58:26.700095-05:00",
+"lock_key": "2026-12-08T09:00:00-05:00",
+"close_line": null,
+"close_price": null,
+"clv": null,
+"closed_at": null,
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"graded_at": null
+},
+"401873111|spread": {
+"id": "401873111|spread",
+"sport": "nfl",
+"mkt": "spread",
+"event_id": "401873111",
+"commence": "2026-12-13T13:00:00-05:00",
+"game": "Bears @ Dolphins",
+"home": "Dolphins",
+"away": "Bears",
+"side": "away",
+"team": "Bears",
+"line": -16.5,
+"price": -117.0,
+"dec": 1.8547,
+"ours": -10.6,
+"gap": 5.95,
+"mkt_p": null,
+"units": 1.0,
+"locked_at": "2026-12-08T09:58:26.700095-05:00",
+"lock_key": "2026-12-08T09:00:00-05:00",
+"close_line": null,
+"close_price": null,
+"clv": null,
+"closed_at": null,
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"graded_at": null
+},
+"401873112|spread": {
+"id": "401873112|spread",
+"sport": "nfl",
+"mkt": "spread",
+"event_id": "401873112",
+"commence": "2026-12-13T13:00:00-05:00",
+"game": "Broncos @ Jets",
+"home": "Jets",
+"away": "Broncos",
+"side": "home",
+"team": "Jets",
+"line": 3.0,
+"price": -101.0,
+"dec": 1.9901,
+"ours": 5.8,
+"gap": 2.79,
+"mkt_p": null,
+"units": 1.0,
+"locked_at": "2026-12-08T09:58:26.700095-05:00",
+"lock_key": "2026-12-08T09:00:00-05:00",
+"close_line": null,
+"close_price": null,
+"clv": null,
+"closed_at": null,
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"graded_at": null
+},
+"401873116|spread": {
+"id": "401873116|spread",
+"sport": "nfl",
+"mkt": "spread",
+"event_id": "401873116",
+"commence": "2026-12-13T13:00:00-05:00",
+"game": "Buccaneers @ Ravens",
+"home": "Ravens",
+"away": "Buccaneers",
+"side": "home",
+"team": "Ravens",
+"line": -2.5,
+"price": -108.0,
+"dec": 1.92593,
+"ours": 0.9,
+"gap": 3.42,
+"mkt_p": null,
+"units": 1.0,
+"locked_at": "2026-12-08T09:58:26.700095-05:00",
+"lock_key": "2026-12-08T09:00:00-05:00",
+"close_line": null,
+"close_price": null,
+"clv": null,
+"closed_at": null,
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"graded_at": null
 }
 },
 "closes": {
@@ -13716,7 +13836,7 @@
 }
 },
 "401937079|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13726,8 +13846,8 @@
 ],
 "cur": [
 5.5,
--115.0,
--105.0
+-118.0,
+-103.0
 ]
 },
 "ml": {
@@ -13736,14 +13856,14 @@
 -180.0
 ],
 "cur": [
-171.0,
--205.0
+165.0,
+-197.0
 ]
 }
 }
 },
 "401937080|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13770,7 +13890,7 @@
 }
 },
 "401921090|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13797,7 +13917,7 @@
 }
 },
 "401906764|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13824,7 +13944,7 @@
 }
 },
 "401921883|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13851,7 +13971,7 @@
 }
 },
 "401925815|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13861,8 +13981,8 @@
 ],
 "cur": [
 1.5,
--118.0,
--102.0
+-119.0,
+-101.0
 ]
 },
 "ml": {
@@ -13878,7 +13998,7 @@
 }
 },
 "401924707|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13887,9 +14007,9 @@
 -108.0
 ],
 "cur": [
--4.5,
--118.0,
--102.0
+-5.5,
+-102.0,
+-118.0
 ]
 },
 "ml": {
@@ -13905,7 +14025,7 @@
 }
 },
 "401909733|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13932,7 +14052,7 @@
 }
 },
 "401909721|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13941,9 +14061,9 @@
 -110.0
 ],
 "cur": [
--13.5,
--116.0,
--105.0
+-12.5,
+-112.0,
+-108.0
 ]
 },
 "ml": {
@@ -13952,14 +14072,14 @@
 700.0
 ],
 "cur": [
--1200.0,
-750.0
+-1050.0,
+675.0
 ]
 }
 }
 },
 "401921884|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13986,7 +14106,7 @@
 }
 },
 "401926870|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -13996,8 +14116,8 @@
 ],
 "cur": [
 -5.5,
--115.0,
--105.0
+-104.0,
+-116.0
 ]
 },
 "ml": {
@@ -14006,14 +14126,14 @@
 215.0
 ],
 "cur": [
--245.0,
-200.0
+-225.0,
+185.0
 ]
 }
 }
 },
 "401925110|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14022,9 +14142,9 @@
 -105.0
 ],
 "cur": [
--13.5,
--108.0,
--112.0
+-12.5,
+-114.0,
+-106.0
 ]
 },
 "ml": {
@@ -14033,14 +14153,14 @@
 675.0
 ],
 "cur": [
--1100.0,
-700.0
+-1050.0,
+675.0
 ]
 }
 }
 },
 "401918974|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14067,7 +14187,7 @@
 }
 },
 "401906786|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14077,8 +14197,8 @@
 ],
 "cur": [
 -11.5,
--111.0,
--109.0
+-117.0,
+-103.0
 ]
 },
 "ml": {
@@ -14094,7 +14214,7 @@
 }
 },
 "401922265|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14104,8 +14224,8 @@
 ],
 "cur": [
 -1.5,
-101.0,
--122.0
+-106.0,
+-115.0
 ]
 },
 "ml": {
@@ -14121,7 +14241,7 @@
 }
 },
 "401922234|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14131,8 +14251,8 @@
 ],
 "cur": [
 -10.5,
--110.0,
--110.0
+-115.0,
+-106.0
 ]
 },
 "ml": {
@@ -14148,7 +14268,7 @@
 }
 },
 "401922034|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14175,7 +14295,7 @@
 }
 },
 "401925924|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14185,8 +14305,8 @@
 ],
 "cur": [
 -19.5,
--111.0,
--109.0
+-107.0,
+-113.0
 ]
 },
 "ml": {
@@ -14202,7 +14322,7 @@
 }
 },
 "401911475|spread": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14211,9 +14331,9 @@
 -110.0
 ],
 "cur": [
--9.5,
--114.0,
--106.0
+-8.5,
+-112.0,
+-108.0
 ]
 },
 "ml": {
@@ -14222,14 +14342,14 @@
 340.0
 ],
 "cur": [
--550.0,
-410.0
+-455.0,
+350.0
 ]
 }
 }
 },
 "401892884|ml": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14239,8 +14359,8 @@
 ],
 "cur": [
 -1.5,
-120.0,
--142.0
+105.0,
+-125.0
 ]
 },
 "ml": {
@@ -14256,7 +14376,7 @@
 }
 },
 "401892886|ml": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14283,7 +14403,7 @@
 }
 },
 "401892890|ml": {
-"t": "2026-12-08T08:58:12.992496-05:00",
+"t": "2026-12-08T09:58:26.700095-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -14308,10 +14428,118 @@
 ]
 }
 }
+},
+"401873117|spread": {
+"t": "2026-12-08T09:58:26.700095-05:00",
+"odds": {
+"spread": {
+"open": [
+-7.5,
+-110.0,
+-110.0
+],
+"cur": [
+-8.5,
+-108.0,
+-111.0
+]
+},
+"ml": {
+"open": [
+-355.0,
+280.0
+],
+"cur": [
+-493.0,
+378.0
+]
+}
+}
+},
+"401873111|spread": {
+"t": "2026-12-08T09:58:26.700095-05:00",
+"odds": {
+"spread": {
+"open": [
+5.5,
+-110.0,
+-110.0
+],
+"cur": [
+16.5,
+-103.0,
+-117.0
+]
+},
+"ml": {
+"open": [
+200.0,
+-245.0
+],
+"cur": [
+1180.0,
+-2500.0
+]
+}
+}
+},
+"401873112|spread": {
+"t": "2026-12-08T09:58:26.700095-05:00",
+"odds": {
+"spread": {
+"open": [
+5.5,
+-110.0,
+-110.0
+],
+"cur": [
+3.0,
+-101.0,
+-118.0
+]
+},
+"ml": {
+"open": [
+200.0,
+-245.0
+],
+"cur": [
+149.0,
+-177.0
+]
+}
+}
+},
+"401873116|spread": {
+"t": "2026-12-08T09:58:26.700095-05:00",
+"odds": {
+"spread": {
+"open": [
+-6.0,
+-110.0,
+-110.0
+],
+"cur": [
+-2.5,
+-108.0,
+-111.0
+]
+},
+"ml": {
+"open": [
+-265.0,
+215.0
+],
+"cur": [
+-133.0,
+112.0
+]
+}
+}
 }
 },
 "locks": {
-"nfl": "2026-11-24T09:00:00-05:00",
+"nfl": "2026-12-08T09:00:00-05:00",
 "cfb": "2026-12-06T09:00:00-05:00",
 "nba": "2026-12-08T08:00:00-05:00",
 "cbb": "2026-12-08T08:00:00-05:00",
@@ -14319,186 +14547,186 @@
 },
 "boards": {
 "nfl": {
-"at": "2026-11-25T21:12:10.254353-05:00",
+"at": "2026-12-08T09:58:26.700095-05:00",
 "rows": [
 {
-"id": "401873081",
-"game": "Bears @ Lions",
-"commence": "2026-11-26T13:00:00-05:00",
-"status": "SKETCHY",
-"team": "Bears",
-"line": -1.5,
-"price": -106.0,
-"ours": 2.8,
-"gap": 4.28,
+"id": "401873109",
+"game": "Vikings @ Patriots",
+"commence": "2026-12-10T20:15:00-05:00",
+"status": "too far off - likely injury/news",
+"team": "Vikings",
+"line": -5.5,
+"price": -105.0,
+"ours": 0.8,
+"gap": 6.27,
 "mkt_p": null
 },
 {
-"id": "401873080",
-"game": "Eagles @ Cowboys",
-"commence": "2026-11-26T16:30:00-05:00",
-"status": "SKETCHY",
-"team": "Cowboys",
-"line": -8.5,
-"price": -111.0,
-"ours": -6.1,
-"gap": 2.43,
-"mkt_p": null
-},
-{
-"id": "401873082",
-"game": "Chiefs @ Bills",
-"commence": "2026-11-26T20:20:00-05:00",
+"id": "401873119",
+"game": "Chiefs @ Bengals",
+"commence": "2026-12-13T13:00:00-05:00",
 "status": "normal line",
 "team": "Chiefs",
-"line": 3.0,
-"price": -120.0,
-"ours": 3.2,
-"gap": 0.23,
-"mkt_p": null
-},
-{
-"id": "401873083",
-"game": "Broncos @ Steelers",
-"commence": "2026-11-27T15:00:00-05:00",
-"status": "normal line",
-"team": "Broncos",
-"line": -3.5,
-"price": -113.0,
-"ours": -2.1,
-"gap": 1.36,
-"mkt_p": null
-},
-{
-"id": "401873087",
-"game": "Saints @ Bengals",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "normal line",
-"team": "Bengals",
-"line": -10.0,
-"price": -107.0,
-"ours": -9.5,
-"gap": 0.49,
-"mkt_p": null
-},
-{
-"id": "401873088",
-"game": "Giants @ Colts",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "SKETCHY",
-"team": "Giants",
-"line": -6.0,
-"price": -109.0,
-"ours": -2.0,
-"gap": 4.05,
-"mkt_p": null
-},
-{
-"id": "401873089",
-"game": "Jets @ Dolphins",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "too far off - likely injury/news",
-"team": "Jets",
-"line": -4.5,
-"price": -105.0,
-"ours": 2.3,
-"gap": 6.79,
-"mkt_p": null
-},
-{
-"id": "401873084",
-"game": "Falcons @ Vikings",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "normal line",
-"team": "Vikings",
-"line": -7.0,
-"price": 100.0,
-"ours": -6.5,
-"gap": 0.48,
-"mkt_p": null
-},
-{
-"id": "401873090",
-"game": "Titans @ Jaguars",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "normal line",
-"team": "Titans",
-"line": 14.5,
-"price": -116.0,
-"ours": 15.4,
-"gap": 0.92,
-"mkt_p": null
-},
-{
-"id": "401873085",
-"game": "Ravens @ Texans",
-"commence": "2026-11-29T13:00:00-05:00",
-"status": "SKETCHY",
-"team": "Ravens",
-"line": 6.5,
-"price": -107.0,
-"ours": 8.9,
-"gap": 2.44,
-"mkt_p": null
-},
-{
-"id": "401873093",
-"game": "Patriots @ Chargers",
-"commence": "2026-11-29T16:05:00-05:00",
-"status": "normal line",
-"team": "Chargers",
-"line": 1.5,
-"price": -118.0,
-"ours": 3.0,
-"gap": 1.52,
-"mkt_p": null
-},
-{
-"id": "401873092",
-"game": "Commanders @ Cardinals",
-"commence": "2026-11-29T16:25:00-05:00",
-"status": "SKETCHY",
-"team": "Commanders",
-"line": -7.0,
+"line": -3.0,
 "price": -104.0,
-"ours": -2.8,
-"gap": 4.23,
+"ours": -2.2,
+"gap": 0.79,
 "mkt_p": null
 },
 {
-"id": "401873091",
-"game": "Seahawks @ 49ers",
-"commence": "2026-11-29T16:25:00-05:00",
+"id": "401873110",
+"game": "Falcons @ Browns",
+"commence": "2026-12-13T13:00:00-05:00",
 "status": "normal line",
-"team": "Seahawks",
-"line": 2.5,
-"price": 100.0,
-"ours": 4.4,
-"gap": 1.88,
-"mkt_p": null
-},
-{
-"id": "401873086",
-"game": "Raiders @ Browns",
-"commence": "2026-11-29T20:20:00-05:00",
-"status": "SKETCHY",
 "team": "Browns",
 "line": -4.5,
-"price": -105.0,
-"ours": -2.3,
-"gap": 2.25,
+"price": -108.0,
+"ours": -3.6,
+"gap": 0.9,
 "mkt_p": null
 },
 {
-"id": "401873094",
-"game": "Panthers @ Buccaneers",
-"commence": "2026-11-30T20:15:00-05:00",
+"id": "401873117",
+"game": "Titans @ Lions",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "SKETCHY",
+"team": "Titans",
+"line": 8.5,
+"price": -111.0,
+"ours": 12.5,
+"gap": 4.04,
+"mkt_p": null
+},
+{
+"id": "401873111",
+"game": "Bears @ Dolphins",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "SKETCHY",
+"team": "Bears",
+"line": -16.5,
+"price": -117.0,
+"ours": -10.6,
+"gap": 5.95,
+"mkt_p": null
+},
+{
+"id": "401873112",
+"game": "Broncos @ Jets",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "SKETCHY",
+"team": "Jets",
+"line": 3.0,
+"price": -101.0,
+"ours": 5.8,
+"gap": 2.79,
+"mkt_p": null
+},
+{
+"id": "401873114",
+"game": "Colts @ Eagles",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "normal line",
+"team": "Eagles",
+"line": -3.0,
+"price": -109.0,
+"ours": -2.0,
+"gap": 1.03,
+"mkt_p": null
+},
+{
+"id": "401873113",
+"game": "Texans @ Commanders",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "normal line",
+"team": "Commanders",
+"line": 2.5,
+"price": -103.0,
+"ours": 2.8,
+"gap": 0.34,
+"mkt_p": null
+},
+{
+"id": "401873115",
+"game": "Saints @ Panthers",
+"commence": "2026-12-13T13:00:00-05:00",
 "status": "normal line",
 "team": "Panthers",
-"line": 3.0,
+"line": -5.5,
+"price": -111.0,
+"ours": -5.1,
+"gap": 0.36,
+"mkt_p": null
+},
+{
+"id": "401873116",
+"game": "Buccaneers @ Ravens",
+"commence": "2026-12-13T13:00:00-05:00",
+"status": "SKETCHY",
+"team": "Ravens",
+"line": -2.5,
+"price": -108.0,
+"ours": 0.9,
+"gap": 3.42,
+"mkt_p": null
+},
+{
+"id": "401873118",
+"game": "Chargers @ Raiders",
+"commence": "2026-12-13T16:05:00-05:00",
+"status": "normal line",
+"team": "Chargers",
+"line": 3.5,
+"price": -118.0,
+"ours": 4.3,
+"gap": 0.79,
+"mkt_p": null
+},
+{
+"id": "401873120",
+"game": "Rams @ 49ers",
+"commence": "2026-12-13T16:25:00-05:00",
+"status": "normal line",
+"team": "49ers",
+"line": -5.5,
+"price": -117.0,
+"ours": -3.6,
+"gap": 1.9,
+"mkt_p": null
+},
+{
+"id": "401873121",
+"game": "Giants @ Seahawks",
+"commence": "2026-12-13T16:25:00-05:00",
+"status": "normal line",
+"team": "Giants",
+"line": 7.0,
+"price": -104.0,
+"ours": 8.1,
+"gap": 1.12,
+"mkt_p": null
+},
+{
+"id": "401873122",
+"game": "Bills @ Packers",
+"commence": "2026-12-13T20:20:00-05:00",
+"status": "normal line",
+"team": "Packers",
+"line": 2.5,
+"price": -101.0,
+"ours": 3.4,
+"gap": 0.85,
+"mkt_p": null
+},
+{
+"id": "401873123",
+"game": "Steelers @ Jaguars",
+"commence": "2026-12-14T20:15:00-05:00",
+"status": "normal line",
+"team": "Jaguars",
+"line": -6.5,
 "price": -112.0,
-"ours": 4.5,
-"gap": 1.52,
+"ours": -4.6,
+"gap": 1.94,
 "mkt_p": null
 }
 ]
@@ -15282,167 +15510,167 @@
 },
 "ratings": {
 "nfl": {
-"hca": 1.62,
+"hca": 1.65,
 "rows": [
 {
 "team": "San Francisco 49ers",
 "r": 7.07,
-"n": 10
+"n": 12
 },
 {
 "team": "Buffalo Bills",
-"r": 7.01,
-"n": 10
-},
-{
-"team": "Jacksonville Jaguars",
-"r": 6.36,
-"n": 10
-},
-{
-"team": "Los Angeles Rams",
-"r": 5.48,
-"n": 10
-},
-{
-"team": "Kansas City Chiefs",
-"r": 5.4,
-"n": 10
-},
-{
-"team": "Detroit Lions",
-"r": 4.45,
-"n": 10
+"r": 6.37,
+"n": 12
 },
 {
 "team": "Seattle Seahawks",
-"r": 4.32,
-"n": 10
+"r": 5.78,
+"n": 12
 },
 {
-"team": "Cincinnati Bengals",
-"r": 4.01,
-"n": 10
-},
-{
-"team": "Denver Broncos",
-"r": 3.75,
-"n": 10
-},
-{
-"team": "Houston Texans",
-"r": 3.61,
-"n": 10
+"team": "Kansas City Chiefs",
+"r": 5.73,
+"n": 12
 },
 {
 "team": "Chicago Bears",
-"r": 3.29,
-"n": 10
+"r": 5.42,
+"n": 12
+},
+{
+"team": "Los Angeles Rams",
+"r": 5.12,
+"n": 12
+},
+{
+"team": "Jacksonville Jaguars",
+"r": 4.92,
+"n": 12
+},
+{
+"team": "Detroit Lions",
+"r": 4.1,
+"n": 12
+},
+{
+"team": "Denver Broncos",
+"r": 2.84,
+"n": 12
 },
 {
 "team": "Minnesota Vikings",
-"r": 1.7,
-"n": 10
+"r": 2.81,
+"n": 12
 },
 {
-"team": "Tampa Bay Buccaneers",
-"r": 0.9,
-"n": 10
-},
-{
-"team": "Green Bay Packers",
-"r": 0.84,
-"n": 10
-},
-{
-"team": "Dallas Cowboys",
-"r": 0.3,
-"n": 11
+"team": "Houston Texans",
+"r": 2.67,
+"n": 12
 },
 {
 "team": "Pittsburgh Steelers",
-"r": -0.01,
-"n": 10
-},
-{
-"team": "New York Giants",
-"r": -0.11,
-"n": 10
+"r": 2.01,
+"n": 12
 },
 {
 "team": "New England Patriots",
-"r": -0.35,
-"n": 10
+"r": 1.93,
+"n": 12
 },
 {
-"team": "Washington Commanders",
-"r": -1.14,
-"n": 10
+"team": "Cincinnati Bengals",
+"r": 1.87,
+"n": 12
+},
+{
+"team": "Green Bay Packers",
+"r": 1.37,
+"n": 12
+},
+{
+"team": "New York Giants",
+"r": -0.7,
+"n": 12
+},
+{
+"team": "Tampa Bay Buccaneers",
+"r": -0.75,
+"n": 12
 },
 {
 "team": "Carolina Panthers",
-"r": -1.99,
-"n": 10
+"r": -0.86,
+"n": 12
 },
 {
-"team": "Atlanta Falcons",
-"r": -3.2,
-"n": 10
+"team": "Dallas Cowboys",
+"r": -1.49,
+"n": 13
+},
+{
+"team": "Washington Commanders",
+"r": -1.81,
+"n": 12
 },
 {
 "team": "Cleveland Browns",
-"r": -3.44,
-"n": 10
-},
-{
-"team": "Indianapolis Colts",
-"r": -3.68,
-"n": 11
+"r": -1.82,
+"n": 12
 },
 {
 "team": "Baltimore Ravens",
-"r": -3.71,
-"n": 11
-},
-{
-"team": "New Orleans Saints",
-"r": -3.89,
-"n": 10
+"r": -3.31,
+"n": 12
 },
 {
 "team": "Las Vegas Raiders",
-"r": -4.08,
-"n": 11
+"r": -3.46,
+"n": 12
 },
 {
 "team": "Philadelphia Eagles",
-"r": -4.15,
-"n": 10
+"r": -3.56,
+"n": 12
 },
 {
-"team": "Los Angeles Chargers",
-"r": -4.98,
-"n": 10
+"team": "Atlanta Falcons",
+"r": -3.78,
+"n": 12
 },
 {
-"team": "Miami Dolphins",
-"r": -5.06,
-"n": 10
+"team": "Indianapolis Colts",
+"r": -3.88,
+"n": 12
 },
 {
-"team": "Arizona Cardinals",
-"r": -5.53,
-"n": 11
+"team": "New Orleans Saints",
+"r": -4.36,
+"n": 12
 },
 {
 "team": "New York Jets",
-"r": -5.73,
-"n": 11
+"r": -4.6,
+"n": 12
+},
+{
+"team": "Arizona Cardinals",
+"r": -5.96,
+"n": 13
+},
+{
+"team": "Los Angeles Chargers",
+"r": -6.1,
+"n": 12
+},
+{
+"team": "Miami Dolphins",
+"r": -6.78,
+"n": 12
 },
 {
 "team": "Tennessee Titans",
-"r": -7.44,
-"n": 10
+"r": -6.8,
+"n": 12
 }
 ]
 },
