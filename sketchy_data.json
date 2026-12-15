@@ -9294,11 +9294,11 @@
 "close_price": -108.0,
 "clv": 3.0,
 "closed_at": "2026-12-14T19:52:56.795424-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 134.0,
+"away_score": 103.0,
+"graded_at": "2026-12-14T23:17:12.369700-05:00"
 },
 "401910108|spread": {
 "id": "401910108|spread",
@@ -9324,11 +9324,11 @@
 "close_price": -112.0,
 "clv": 0.0,
 "closed_at": "2026-12-14T21:40:09.969946-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 120.0,
+"away_score": 125.0,
+"graded_at": "2026-12-14T23:17:12.369700-05:00"
 },
 "401910110|spread": {
 "id": "401910110|spread",
@@ -9354,11 +9354,11 @@
 "close_price": -102.0,
 "clv": 0.0,
 "closed_at": "2026-12-14T21:40:09.969946-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 135.0,
+"away_score": 129.0,
+"graded_at": "2026-12-14T23:17:12.369700-05:00"
 },
 "401910112|spread": {
 "id": "401910112|spread",
@@ -9504,11 +9504,11 @@
 "close_price": -115.0,
 "clv": -2.0,
 "closed_at": "2026-12-14T21:40:09.969946-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 86.0,
+"away_score": 84.0,
+"graded_at": "2026-12-14T23:17:12.369700-05:00"
 },
 "401892928|ml": {
 "id": "401892928|ml",
@@ -9534,11 +9534,11 @@
 "close_price": -120.0,
 "clv": -0.0246,
 "closed_at": "2026-12-14T19:52:56.795424-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "W",
+"pl": 0.8696,
+"home_score": 4.0,
+"away_score": 1.0,
+"graded_at": "2026-12-14T23:17:12.369700-05:00"
 },
 "401892929|ml": {
 "id": "401892929|ml",
@@ -17808,7 +17808,7 @@
 }
 },
 "401874404|spread": {
-"t": "2026-12-14T21:40:09.969946-05:00",
+"t": "2026-12-14T23:17:12.369700-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -17818,8 +17818,8 @@
 ],
 "cur": [
 -12.5,
--108.0,
--112.0
+-112.0,
+-108.0
 ]
 },
 "ml": {
@@ -17835,7 +17835,7 @@
 }
 },
 "401874405|spread": {
-"t": "2026-12-14T21:40:09.969946-05:00",
+"t": "2026-12-14T23:17:12.369700-05:00",
 "odds": {
 "spread": {
 "open": [
@@ -17862,7 +17862,7 @@
 }
 },
 "401874298|spread": {
-"t": "2026-12-14T21:40:09.969946-05:00",
+"t": "2026-12-14T23:17:12.369700-05:00",
 "odds": {
 "spread": {
 "open": [
