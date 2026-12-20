@@ -9234,11 +9234,11 @@
 "close_price": -105.0,
 "clv": 1.5,
 "closed_at": "2026-12-19T19:53:05.154922-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 35.0,
+"away_score": 33.0,
+"graded_at": "2026-12-20T00:46:56.248255-05:00"
 },
 "401910106|spread": {
 "id": "401910106|spread",
