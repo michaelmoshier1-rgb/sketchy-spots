@@ -12264,11 +12264,11 @@
 "close_price": -108.0,
 "clv": -1.0,
 "closed_at": "2026-12-19T20:42:14.953271-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 69.0,
+"away_score": 80.0,
+"graded_at": "2026-12-19T23:22:33.528812-05:00"
 },
 "401892963|ml": {
 "id": "401892963|ml",
