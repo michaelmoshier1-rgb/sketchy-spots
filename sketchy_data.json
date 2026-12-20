@@ -12234,11 +12234,11 @@
 "close_price": -108.0,
 "clv": -1.0,
 "closed_at": "2026-12-19T20:42:14.953271-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 59.0,
+"away_score": 63.0,
+"graded_at": "2026-12-19T22:35:18.340211-05:00"
 },
 "401925870|spread": {
 "id": "401925870|spread",
