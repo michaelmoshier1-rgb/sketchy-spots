@@ -11484,11 +11484,11 @@
 "close_price": -103.0,
 "clv": 2.0,
 "closed_at": "2026-12-19T21:17:54.322573-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"graded_at": null
+"result": "L",
+"pl": -1.0,
+"home_score": 106.0,
+"away_score": 114.0,
+"graded_at": "2026-12-20T00:07:39.653155-05:00"
 },
 "401922516|spread": {
 "id": "401922516|spread",
